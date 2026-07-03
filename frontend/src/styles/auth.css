@@ -1,0 +1,155 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Full page background */
+body{
+    min-height:100vh;
+    background:
+        linear-gradient(
+            135deg,
+            #E0F2FE,
+            #BFDBFE,
+            #F8FAFC
+        );
+}
+
+/* Center container */
+.auth-container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+/* Glassmorphism card */
+.mobile-card{
+    width:360px;
+    min-height:650px;
+
+    background:
+        rgba(255,255,255,0.75);
+
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+
+    border-radius:30px;
+
+    padding:40px;
+
+    box-shadow:
+        0 20px 40px rgba(0,0,0,0.10);
+
+    border:
+        1px solid rgba(255,255,255,0.4);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+/* Logo */
+.logo{
+    font-size:70px;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* Heading */
+.title{
+    text-align:center;
+    color:#1E293B;
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+/* Subtitle */
+.subtitle{
+    text-align:center;
+    color:#64748B;
+    margin-bottom:30px;
+    font-size:15px;
+}
+
+/* Input boxes */
+.input{
+    width:100%;
+    padding:15px 20px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#F8FAFC;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+.input:focus{
+    box-shadow:
+        0 0 0 3px
+        rgba(59,130,246,0.2);
+}
+
+/* Buttons */
+.btn{
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563EB;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 10px 20px
+        rgba(37,99,235,0.2);
+}
+
+/* Secondary text */
+.bottom{
+    text-align:center;
+
+    margin-top:25px;
+
+    color:#64748B;
+
+    font-size:14px;
+}
+
+.bottom a{
+    color:#2563EB;
+    text-decoration:none;
+    font-weight:600;
+}
